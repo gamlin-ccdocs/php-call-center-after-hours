@@ -1,0 +1,32 @@
+{
+    "name": "vicistack/call-center-after-hours",
+    "description": "After-Hours Call Center Strategy: IVR, Voicemail, or AI — Which Pays Off?",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "call",
+        "center",
+        "after",
+        "hours"
+    ],
+    "homepage": "https://vicistack.com/blog/call-center-after-hours/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\CallCenterAfterHours\\": "src/"
+        }
+    }
+}
